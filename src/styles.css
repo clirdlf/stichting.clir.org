@@ -88,17 +88,13 @@
   }
 
   .wordmark {
-    @apply inline-flex w-fit items-center gap-3 font-bold;
-    font-size: 1.35rem;
-    color: var(--color-pine);
+    width: 11.125rem;
     max-width: 100%;
-    letter-spacing: -0.025em;
   }
 
-  .brand-mark {
-    width: 2.5rem;
-    height: 2.5rem;
-    flex: none;
+  .wordmark img {
+    width: 100%;
+    height: auto;
   }
 
   .main-nav {
@@ -337,8 +333,7 @@
     min-height: 0;
     padding-block-start: 0.8rem;
   }
-  .wordmark { font-size: 1.17rem; }
-  .brand-mark { width: 2.15rem; height: 2.15rem; }
+  .wordmark { width: 9.5rem; }
   .main-nav {
     grid-column: 1 / -1;
     grid-row: 2;
