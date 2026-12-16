@@ -1,0 +1,18 @@
+{
+  "name": "stichting-clir",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "eleventy && npm run css",
+    "css": "tailwindcss -i src/styles.css -o _site/assets/styles.css --minify",
+    "dev": "npm run build && concurrently --kill-others \"eleventy --serve\" \"tailwindcss -i src/styles.css -o _site/assets/styles.css --watch\""
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2",
+    "@fontsource-variable/figtree": "^5.2.10",
+    "@tailwindcss/cli": "^4.1.0",
+    "concurrently": "^9.2.1",
+    "tailwindcss": "^4.1.0"
+  }
+}

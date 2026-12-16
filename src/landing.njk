@@ -1,0 +1,111 @@
+---
+pagination:
+  data: languages
+  size: 1
+  alias: locale
+permalink: "{{ locale.path }}index.html"
+---
+<!doctype html>
+<html lang="{{ locale.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ locale.description }}">
+  <meta name="theme-color" content="#f7f8f4">
+  <title>Stichting CLIR | {{ locale.heroTitle }}</title>
+  {% for language in languages %}
+  <link rel="alternate" hreflang="{{ language.lang }}" href="{{ language.path | url }}">
+  {% endfor %}
+  <link rel="icon" href="{{ '/assets/favicon.svg' | url }}" type="image/svg+xml">
+  <link rel="preload" href="{{ '/assets/figtree-latin-wght-normal.woff2' | url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/styles.css' | url }}">
+  <script src="{{ '/assets/language-links.js' | url }}" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">{{ locale.skip }}</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="{{ locale.path | url }}">
+        <img class="brand-mark" src="{{ '/assets/favicon.svg' | url }}" width="40" height="40" alt="">
+        Stichting CLIR
+      </a>
+      <nav class="main-nav" aria-label="{{ locale.mainNav }}">
+        <a href="#mission">{{ locale.missionNav }}</a>
+        <a href="#focus">{{ locale.focusNav }}</a>
+        <a href="#about">{{ locale.aboutNav }}</a>
+      </nav>
+      <nav class="languages" aria-label="{{ locale.languageNav }}">
+        {% for language in languages %}
+        <a href="{{ language.path | url }}" lang="{{ language.lang }}" hreflang="{{ language.lang }}" aria-label="{% if language.lang == 'en' %}English{% else %}Nederlands{% endif %}"{% if language.lang == locale.lang %} aria-current="page"{% endif %}>{{ language.lang | upper }}</a>
+        {% endfor %}
+      </nav>
+    </div>
+  </header>
+
+  <main class="layout-statement" id="main" tabindex="-1">
+    <section class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-panel">
+        <h1 id="hero-title">{{ locale.heroTitle }}</h1>
+        <p>{{ locale.heroText }}</p>
+        <a class="primary-link" href="#mission">
+          {{ locale.heroAction }}
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M10 3.5v12m-4.5-4.5 4.5 4.5 4.5-4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+      <figure class="hero-figure">
+        <img src="{{ '/assets/national-library.webp' | url }}"
+          srcset="{{ '/assets/national-library-small.webp' | url }} 780w, {{ '/assets/national-library.webp' | url }} 1280w"
+          sizes="(max-width: 42rem) calc(100vw - 2rem), (max-width: 64rem) calc(100vw - 4rem), (max-width: 87rem) calc(100vw - 7rem), 80rem"
+          width="1280" height="913" fetchpriority="high" alt="{{ locale.imageAlt }}">
+        <figcaption>
+          <span>{{ locale.imagePlace }}</span>
+          <span><a href="https://commons.wikimedia.org/wiki/File:Koninklijke_Bibliotheek_(7985207450).jpg">{{ locale.imageCredit }}</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="shell mission section-grid" id="mission" aria-labelledby="mission-title" tabindex="-1">
+      <h2 id="mission-title">{{ locale.missionTitle }}</h2>
+      <p>{{ locale.missionText }}</p>
+    </section>
+
+    <section class="focus-section" id="focus" aria-labelledby="focus-title" tabindex="-1">
+      <div class="shell section-grid">
+        <div>
+          <h2 id="focus-title">{{ locale.focusTitle }}</h2>
+          <p class="focus-intro">{{ locale.focusIntro }}</p>
+        </div>
+        <ul class="focus-list">
+          {% for area in locale.focus %}
+          <li>
+            <h3>{{ area.title }}</h3>
+            <p>{{ area.text }}</p>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </section>
+
+    <section class="shell about section-grid" id="about" aria-labelledby="about-title" tabindex="-1">
+      <h2 id="about-title">{{ locale.aboutTitle }}</h2>
+      <div class="grid gap-5">
+        <p>{{ locale.aboutText }}</p>
+        <a class="text-link" href="https://www.clir.org/about-us/" hreflang="en">{{ locale.aboutAction }}
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 15 15 5M7 5h8v8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a href="{{ locale.path | url }}">Stichting CLIR</a>
+      <span>{{ locale.location }}</span>
+    </div>
+  </footer>
+</body>
+</html>

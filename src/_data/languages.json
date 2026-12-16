@@ -1,0 +1,80 @@
+[
+  {
+    "lang": "en",
+    "path": "/",
+    "description": "Meet Stichting CLIR, the Netherlands-based foundation leading CLIR’s European operations.",
+    "skip": "Skip to content",
+    "mainNav": "Main navigation",
+    "languageNav": "Language",
+    "missionNav": "Mission",
+    "focusNav": "Areas of work",
+    "aboutNav": "About",
+    "heroTitle": "CLIR’s foundation in Europe",
+    "heroText": "Based in the Netherlands, Stichting CLIR supports the preservation and accessibility of cultural heritage and scholarly resources.",
+    "heroAction": "Explore our mission",
+    "imageAlt": "Exterior of the National Library of the Netherlands, with the word Bibliotheek across the facade",
+    "imagePlace": "National Library of the Netherlands, The Hague",
+    "imageCredit": "Photo by Koninklijke Bibliotheek",
+    "missionTitle": "Our mission",
+    "missionText": "We advance the development, accessibility, preservation, and responsible stewardship of cultural heritage, scholarly resources, and information infrastructure. This work supports research, education, and public knowledge.",
+    "focusTitle": "Areas of work",
+    "focusIntro": "Our statutes set out priorities for the foundation’s work in Europe.",
+    "focus": [
+      {
+        "title": "Preservation and access",
+        "text": "Protect digital and physical collections of cultural, historical, and scholarly value and improve access to them."
+      },
+      {
+        "title": "Research and collaboration",
+        "text": "Advance knowledge and practice in library and information science. Help institutions work across borders and build expertise in information infrastructure and the digital humanities."
+      },
+      {
+        "title": "Long-term access to knowledge",
+        "text": "Encourage innovation in data curation and digital preservation, and help the public understand why long-term access to information matters."
+      }
+    ],
+    "aboutTitle": "About Stichting CLIR",
+    "aboutText": "Stichting CLIR is an initiative of the Council on Library and Information Resources (CLIR), an independent nonprofit that works with libraries, cultural institutions, and higher education communities. The foundation leads CLIR’s European operations. Its statutory seat is in The Hague, where it is hosted by the National Library of the Netherlands.",
+    "aboutAction": "Learn more about CLIR",
+    "location": "The Hague, Netherlands"
+  },
+  {
+    "lang": "nl",
+    "path": "/nl/",
+    "description": "Maak kennis met Stichting CLIR, de Nederlandse stichting die leidinggeeft aan de Europese activiteiten van CLIR.",
+    "skip": "Direct naar de inhoud",
+    "mainNav": "Hoofdnavigatie",
+    "languageNav": "Taal",
+    "missionNav": "Missie",
+    "focusNav": "Werkterreinen",
+    "aboutNav": "Over ons",
+    "heroTitle": "De stichting van CLIR in Europa",
+    "heroText": "Vanuit Nederland zet Stichting CLIR zich in voor het behoud en de toegankelijkheid van cultureel erfgoed en wetenschappelijke bronnen.",
+    "heroAction": "Ontdek onze missie",
+    "imageAlt": "Buitenkant van de Koninklijke Bibliotheek met het woord Bibliotheek op de gevel",
+    "imagePlace": "KB, de nationale bibliotheek, Den Haag",
+    "imageCredit": "Foto van de Koninklijke Bibliotheek",
+    "missionTitle": "Onze missie",
+    "missionText": "We bevorderen de ontwikkeling, toegankelijkheid, het behoud en het verantwoord beheer van cultureel erfgoed, wetenschappelijke bronnen en informatie-infrastructuur. Daarmee ondersteunen we onderzoek, onderwijs en publieke kennis.",
+    "focusTitle": "Werkterreinen",
+    "focusIntro": "Onze statuten beschrijven de prioriteiten van de stichting voor haar werk in Europa.",
+    "focus": [
+      {
+        "title": "Behoud en toegankelijkheid",
+        "text": "Digitale en fysieke collecties van culturele, historische en wetenschappelijke waarde behouden en beter toegankelijk maken."
+      },
+      {
+        "title": "Onderzoek en samenwerking",
+        "text": "Kennis en goede praktijken in de bibliotheek- en informatiewetenschappen bevorderen. Instellingen helpen om over landsgrenzen heen samen te werken en expertise op te bouwen in informatie-infrastructuur en digitale geesteswetenschappen."
+      },
+      {
+        "title": "Duurzame toegang tot kennis",
+        "text": "Innovatie in databeheer en digitale conservering stimuleren en het publieke bewustzijn vergroten van het belang van langdurige toegang tot informatie."
+      }
+    ],
+    "aboutTitle": "Over Stichting CLIR",
+    "aboutText": "Stichting CLIR is een initiatief van de Council on Library and Information Resources (CLIR), een onafhankelijke non-profitorganisatie die samenwerkt met bibliotheken, culturele instellingen en het hoger onderwijs. De stichting geeft leiding aan de Europese activiteiten van CLIR. De statutaire zetel is Den Haag, waar de KB, de nationale bibliotheek, onderdak biedt aan de stichting.",
+    "aboutAction": "Meer over CLIR",
+    "location": "Den Haag, Nederland"
+  }
+]
